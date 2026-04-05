@@ -1,4 +1,4 @@
-package io.agentgrid.agentgridneobankapi.infrastrecture.repository;
+package io.agentgrid.agentgridneobankapi.infrastructure.repository;
 
 
 
